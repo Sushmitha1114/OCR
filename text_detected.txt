@@ -1,0 +1,48 @@
+Tax Invoice
+sold By: INDOSPIRIT PRIVATE LIMITED ,
+Ship-from Address: Mar-asandr•a and - Venkatapura Villages. Kasaba Hob". Taluk ,DiSt -Kolar. Bangalore
+Karnataka. - 563130, IN-KA
+GSTIN - 29AAFC12112PIZD
+Order ID:
+OD435542614065859100
+Order Date: 23-09-2025
+Invoice Date: 24-09-2025
+PAN: AAFC12112P
+CIN: 1.151 9001JP2019PTC190711
+Invoice Number # FAT5SB2600069734
+Billing Address
+Sushmitha
+1-1-564-1 , Rk nagar, Rk nagar,
+Anantapur 515001 Andhra
+Pradesh
+Phone: xxxxxxxxxx
+Qty
+SAC: 998599
+Description
+Protect Promise Fee
+No: 5VHQWC41
+IGST: %
+Total
+Gross
+Amount
+99.00
+99.00
+Discounts
+'Coupons
+0.00
+0.00
+Grand Total
+Taxable
+value
+83.90
+83.90
+IGSTZ
+15.10
+15.1
+Total
+99.00
+99.00
+99.00
+Indospirit Private Limited
+Authorized Signatory
+
